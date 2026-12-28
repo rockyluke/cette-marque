@@ -2009,5 +2009,40 @@
     "source": "https://commons.wikimedia.org/wiki/File:Perrier_logo.svg",
     "license": "Public domain",
     "artist": "The original uploader was Vargklo at English Wikipedia."
+  },
+  "Brandt": {
+    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Brandt%20logo.png",
+    "commons_title": "File:Brandt logo.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Brandt_logo.png",
+    "license": "Public domain",
+    "artist": "Unknown author"
+  },
+  "Herschel": {
+    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Herschel%20Supply%20Black%20Logo.svg",
+    "commons_title": "File:Herschel Supply Black Logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Herschel_Supply_Black_Logo.svg",
+    "license": "Public domain",
+    "artist": "Herschel Supply Co."
+  },
+  "Kipling": {
+    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kipling.png",
+    "commons_title": "File:Kipling.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Kipling.png",
+    "license": "CC BY-SA 4.0",
+    "artist": "Luciadenham"
+  },
+  "Purina": {
+    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Purina-logo.svg",
+    "commons_title": "File:Purina-logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Purina-logo.svg",
+    "license": "Public domain",
+    "artist": "Unknown author"
+  },
+  "SC Johnson": {
+    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/SC%20Johnson%202018.svg",
+    "commons_title": "File:SC Johnson 2018.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:SC_Johnson_2018.svg",
+    "license": "Public domain",
+    "artist": "S.C. Johnson & Son"
   }
 }
